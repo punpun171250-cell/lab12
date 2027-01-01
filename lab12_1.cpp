@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-long long fibonacci(int x) ;
+long long fibonacci(int x);
 
 int main(){
     clock_t start = clock();
