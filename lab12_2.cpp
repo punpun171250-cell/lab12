@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-int gcd(int x,int y) ;
+int gcd(int x,int y);
 
 int main(){
     int x, y;
